@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Carrinho</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<header>
+  <img src="img/logo.png" alt="Logo Joias Luxo" class="logo">
+  <a href="index.html">Voltar</a>
+</header>
+
+<section id="itens"></section>
+<h2 id="total"></h2>
+
+<button id="finalizar">Finalizar Compra</button>
+
+<div id="pagamento" style="display:none;">
+  <h3>Forma de Pagamento</h3>
+
+  <label>
+    <input type="radio" name="pagamento" value="Dinheiro">
+    Dinheiro
+  </label><br>
+
+  <label>
+    <input type="radio" name="pagamento" value="Pix">
+    Pix
+  </label><br>
+
+  <label>
+    <input type="radio" name="pagamento" value="Cartão">
+    Cartão
+  </label><br>
+
+  <button id="confirmar">Confirmar Compra</button>
+</div>
+
+
+<script src="carrinho.js"></script>
+</body>
+</html>
